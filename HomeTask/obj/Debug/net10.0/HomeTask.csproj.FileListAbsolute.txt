@@ -1,0 +1,14 @@
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfoInputs.cache
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.AssemblyInfo.cs
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.csproj.CoreCompileInputs.cache
+C:\Users\2026\Desktop\C#\less-77\HomeTask\bin\Debug\net10.0\HomeTask.exe
+C:\Users\2026\Desktop\C#\less-77\HomeTask\bin\Debug\net10.0\HomeTask.deps.json
+C:\Users\2026\Desktop\C#\less-77\HomeTask\bin\Debug\net10.0\HomeTask.runtimeconfig.json
+C:\Users\2026\Desktop\C#\less-77\HomeTask\bin\Debug\net10.0\HomeTask.dll
+C:\Users\2026\Desktop\C#\less-77\HomeTask\bin\Debug\net10.0\HomeTask.pdb
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.dll
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\refint\HomeTask.dll
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.pdb
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\HomeTask.genruntimeconfig.cache
+C:\Users\2026\Desktop\C#\less-77\HomeTask\obj\Debug\net10.0\ref\HomeTask.dll
